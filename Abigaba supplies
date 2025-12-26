@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abigaba Construction & Supplies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      max-width: 600px;
+      margin: 15px auto 0;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #60a5fa;
+    }
+    .cta {
+      text-align: center;
+      padding: 60px 20px;
+      background: #020617;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      border-radius: 999px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <header style="background-image:url('https://source.unsplash.com/1600x900/?uganda,construction'); background-size:cover; background-position:center;">
+    <h1>Abigaba Construction & Supplies</h1>
+    <p>Reliable construction materials supplied fast to all parts of Uganda. When the build can’t wait, neither do we.</p>
+  </header>
+
+  <section>
+    <img src="https://source.unsplash.com/1200x800/?uganda,building-materials" alt="Construction materials in Uganda" style="width:100%; border-radius:16px; margin-bottom:40px;">
+    <h2>What We Supply</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?cement,uganda" style="width:100%; border-radius:10px; margin-bottom:15px;" alt="Construction materials Uganda">
+        <h3>Construction Materials</h3>
+        <p>Cement, sand, aggregates, steel, bricks, blocks and other essential building materials.</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?uganda,delivery,truck" style="width:100%; border-radius:10px; margin-bottom:15px;" alt="Construction delivery Uganda">
+        <h3>Fast Nationwide Delivery</h3>
+        <p>We supply to all parts of Uganda with reliable and timely delivery, even on short notice.</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/800x600/?uganda,construction-site" style="width:100%; border-radius:10px; margin-bottom:15px;" alt="Construction site Uganda">
+        <h3>Trusted for Any Project</h3>
+        <p>From small residential builds to large commercial projects, we deliver quality without delays.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:60px 20px; max-width:1000px; margin:auto;">
+    <h2>Why Builders Choose Abigaba</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. You Call or WhatsApp</h3>
+        <p>Tell us what you need, where the site is, and when you need it. No paperwork drama.</p>
+      </div>
+      <div class="card">
+        <h3>2. We Prepare & Dispatch</h3>
+        <p>Your materials are packed and loaded fast, ready for delivery anywhere in Uganda.</p>
+      </div>
+      <div class="card">
+        <h3>3. You Keep Building</h3>
+        <p>Materials arrive on time so your workers stay active and your project stays on schedule.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>Get Quality Materials Without Delays</h2>
+    <p>Projects fail when supplies arrive late. Abigaba Construction & Supplies delivers fast, anywhere in Uganda, so your work keeps moving.</p>
+    <a href="#contact">Request Materials Now</a>
+  </div>
+
+  <section id="contact" style="padding:60px 20px; max-width:1000px; margin:auto;">
+    <h2>Contact Abigaba Construction & Supplies</h2>
+    <p>Tell us what materials you need and where the site is located. We respond fast.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Email Us</h3>
+        <p>For quotations and inquiries.</p>
+        <p><strong>Email:</strong> Kamugishadoreen86@gmail.com</p>
+      </div>
+      <div class="card">
+        <h3>Call or WhatsApp</h3>
+        <p>Fastest way to place an order.</p>
+        <p><strong>Phone / WhatsApp:</strong> 0758952230 / 0773259550</p>
+      </div>
+      <div class="card">
+        <h3>Service Coverage</h3>
+        <p>We supply construction materials to all regions of Uganda with reliable delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/256758952230" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#22c55e; color:white; padding:14px 22px; border-radius:999px; text-decoration:none; font-weight:600; box-shadow:0 10px 25px rgba(0,0,0,0.35); z-index:999;">WhatsApp Us</a>
+
+  <footer>
+    © 2025 Abigaba Construction & Supplies. Supplying Uganda, fast and reliable.
+  </footer>
+
+</body>
+</html>
